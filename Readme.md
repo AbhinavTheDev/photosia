@@ -1,5 +1,7 @@
 # Photosia — A Small Accessible Photo Library
 
+<img src="./public/placeholder.png" alt="photosia" />
+
 ## Table of Contents
 - [What it is](#what-it-is)
 - [How React Aria is used here](#how-react-aria-is-used-here)

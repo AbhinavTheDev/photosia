@@ -1,5 +1,113 @@
 [
   {
+    "id": "pexels-taj-mahal",
+    "urls": {
+      "regular": "https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "small": "https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg?auto=compress&cs=tinysrgb&w=520"
+    },
+    "width": 6000,
+    "height": 4000,
+    "description": "Taj Mahal at sunrise with warm light",
+    "username": "Pexels",
+    "album": "art-architecture"
+  },
+  {
+    "id": "pexels-goa-beach",
+    "urls": {
+      "regular": "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "small": "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg?auto=compress&cs=tinysrgb&w=520"
+    },
+    "width": 5472,
+    "height": 3648,
+    "description": "Golden sands and palms on an Indian beach (Goa)",
+    "username": "Pexels",
+    "album": "nature-beaches"
+  },
+  {
+    "id": "pexels-himalayan-valley",
+    "urls": {
+      "regular": "https://images.pexels.com/photos/4171731/pexels-photo-4171731.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "small": "https://images.pexels.com/photos/4171731/pexels-photo-4171731.jpeg?auto=compress&cs=tinysrgb&w=520"
+    },
+    "width": 5184,
+    "height": 3456,
+    "description": "High Himalayan valley with crisp mountain light",
+    "username": "Pexels",
+    "album": "nature-mountains"
+  },
+  {
+    "id": "pexels-indiastreet-color",
+    "urls": {
+      "regular": "https://images.pexels.com/photos/20305336/pexels-photo-20305336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "small": "https://images.pexels.com/photos/20305336/pexels-photo-20305336.jpeg?auto=compress&cs=tinysrgb&w=520"
+    },
+    "width": 4000,
+    "height": 6000,
+    "description": "Vibrant peacocks basking in the sun",
+    "username": "Pexels",
+    "album": "travel-cities"
+  },
+  {
+    "id": "pexels-indian-food",
+    "urls": {
+      "regular": "https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "small": "https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=520"
+    },
+    "width": 4000,
+    "height": 2667,
+    "description": "Colorful Indian street food spread",
+    "username": "Pexels",
+    "album": "travel-food"
+  },
+  {
+    "id": "pexels-holi-festival",
+    "urls": {
+      "regular": "https://images.pexels.com/photos/19360699/pexels-photo-19360699.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "small": "https://images.pexels.com/photos/19360699/pexels-photo-19360699.jpeg?auto=compress&cs=tinysrgb&w=520"
+    },
+    "width": 5616,
+    "height": 3744,
+    "description": "Holi celebrations — people throwing colored powder",
+    "username": "Pexels",
+    "album": "people-events"
+  },
+  {
+    "id": "pexels-bengal-tiger",
+    "urls": {
+      "regular": "https://images.pexels.com/photos/145939/pexels-photo-145939.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "small": "https://images.pexels.com/photos/145939/pexels-photo-145939.jpeg?auto=compress&cs=tinysrgb&w=520"
+    },
+    "width": 5184,
+    "height": 3456,
+    "description": "Bengal tiger in tall grass (wildlife)",
+    "username": "Pexels",
+    "album": "animals-wildlife"
+  },
+  {
+    "id": "pexels-kerala-backwaters",
+    "urls": {
+      "regular": "https://images.pexels.com/photos/37185468/pexels-photo-37185468.jpeg",
+      "small": "https://images.pexels.com/photos/37185468/pexels-photo-37185468.jpeg"
+    },
+    "width": 6000,
+    "height": 4000,
+    "description": "Scenic view of a traditional houseboat on Vembanad Lake surrounded by blooming lotus flowers and palm trees.",
+    "username": "Mohit Khare",
+    "album": "travel-adventure"
+  },
+  {
+    "id": "pexels-indian-bird",
+    "urls": {
+      "regular": "https://images.pexels.com/photos/459225/pexels-photo-459225.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "small": "https://images.pexels.com/photos/459225/pexels-photo-459225.jpeg?auto=compress&cs=tinysrgb&w=520"
+    },
+    "width": 5184,
+    "height": 3456,
+    "description": "Colorful Indian bird perched on a branch",
+    "username": "Pexels",
+    "album": "animals-birds"
+  },
+  {
     "id": "pexels-mountain-camp",
     "urls": {
       "regular": "https://images.pexels.com/photos/1271619/pexels-photo-1271619.jpeg?auto=compress&cs=tinysrgb&w=1200",

@@ -1,0 +1,24 @@
+{
+  "name": "react-aria-photosia",
+  "private": true,
+  "version": "0.0.0",
+  "source": "src/index.html",
+  "scripts": {
+    "start": "parcel",
+    "dev": "parcel",
+    "build": "parcel build"
+  },
+  "dependencies": {
+    "@react-spectrum/s2": "^1.4.0",
+    "lucide-react": "^0.517.0",
+    "react": "^19.2.4",
+    "react-aria-components": "^1.18.0",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "parcel": "^2",
+    "typescript": "^5"
+  }
+}

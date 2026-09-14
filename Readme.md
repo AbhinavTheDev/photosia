@@ -70,6 +70,7 @@ Notes on styling: the project uses nested CSS rules inside component CSS files (
 
 Here are some ways to extend Photosia and what you might learn from each:
 
+- **A Photo Library using Unsplash, pexel & pixabay apis** with a backend (API abstraction, caching, pagination, rate-limit handling, search, filters, image metadata, favorites, collections, user libraries) and frontend (Semantic search, Auto tags, Favorites, Collections, Color search, Orientation/filter)
 - Add persistent storage: persist album assignments in `localStorage` or a simple backend to learn serialization and syncing.
 - Keyboard-first workflows: add keyboard shortcuts (e.g., `?` to open help, `n`/`p` to navigate) and accessible announcement feedback.
 - Theming: add a theme system with CSS variables and a toggle for dark/light mode.
